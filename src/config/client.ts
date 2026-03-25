@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "9",
 
   // Services
   services: [
@@ -79,9 +79,15 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Paula Greaves", rating: 5, text: "I had granite patio slabs fitted to perfection today by MB PAVING. The craftsmanship is outstanding and the lads were respectful, friendly, and helpful. They listened to my exact requirements and did a better job than I thought possible.  I would rec", date: "5 years ago" },
+    { name: "Overcliffe Mansions", rating: 5, text: "Excellent team with a professional and committed way to work. They have done an amazing job for us at a fair price. 10 years guarantee in writing, liability insurance and quotation were submitted immediately when request completed the job in timely m", date: "5 years ago" },
+    { name: "Emma Parker", rating: 5, text: "I recently had my patio replaced with resin bound paving. MB Paving have done a fantastic job. They were very professional and gave me some excellent advice. I couldn't be happier with my new patio and would certainly recommend them. ", date: "8 years ago" },
+    { name: "James Spratt", rating: 5, text: "**** WARNING DO NOT USE THIS COMPANY *********  MB PAVING LTD have been taken to court for extremely poor and dangerous work. …  ", date: "Edited 8 years ago" },
+    { name: "Arpad Miklos", rating: 5, text: "Mike and Ricky have just finished  block paving our driveway they have done a fantastic job very friendly team who tries very hard to make their customers happy their quotes are also beat all the other companies around Poole area.Thank you for doing", date: "6 years ago" },
+    { name: "J Morgan", rating: 5, text: "Front Wall, Driveway and back Garden patio done for me by MB Paving. Delivered on time on budget and to a good standard. Would recommend these guys. Thanks ", date: "8 years ago" },
+    { name: "james smith", rating: 5, text: "Very satisfied with the patio that was laid,the team were very friendly and helpful and obliging and we would use them again if we had any other projects. REC0MMENDED.  ", date: "5 years ago" },
+    { name: "Emma Joyce", rating: 5, text: "Seems to be 2 companies operating here; as there are those who experience excellent service and those who don't. Be very careful you ask for the 10/10 team, because the alternative is disappointing. ", date: "6 years ago" },
+    { name: "Vitor Pereira", rating: 5, text: "Back garden and Patio all finished in high quality. Very clear on pricing and availability. Polite and friendly throughout. Highly recommend. ", date: "8 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
